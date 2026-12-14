@@ -15,6 +15,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Run workflows on PHP 8.4 (#22)
 - Auto-assign issues and pull requests
 
 ## [1.0.2] - 2026-10-28
